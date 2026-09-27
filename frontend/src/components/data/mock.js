@@ -77,6 +77,15 @@ export const portfolioData = {
 
   /* Certificates: reverse chronological (newest first) by issue month/year */
   certificates: [
+    // {
+    //   id: 5,
+    //   title: "Sales Management",
+    //   issuer: "HubSpot",
+    //   date: "9/2026",
+    //   description: "Sales Management certification from HubSpot.",
+    //   link: "https://www.salesmanagement.com/",
+    //   certificatePdf: "/certificates/sales.pdf",
+    // },
     {
       id: 4,
       title: "Git/GitHub Foundations",
@@ -173,6 +182,7 @@ export const portfolioData = {
   ],
 
   volunteer: [
+
     {
       id: 0,
       role : "Ambassador",
@@ -191,24 +201,30 @@ export const portfolioData = {
       location: "Hybrid, Athens",
       description:
         "Planned and coordinated hackathons and tech events, managing organizing teams of 10+ members and supporting 150+ student participants with technical challenges.",
+      linkUrl: "https://codingclub.di.uoa.gr/",
+      linkLabel: "View website",
     },
     {
       id: 3,
-      role: "Tech Mentor",
+      role: "Technology Mentor",
       organization: "Sistech Global",
       duration: "9/2025 - 12/2025",
       location: "Remote",
       description:
-        "Hands-on digital and AI support for 10+ refugee women, teaching practical technology and programming skills for professional integration.",
+        "Sistech is a non-profit organization that provides hands-on digital and AI support for refugee women, teaching practical technology and programming skills for professional integration.",
+      linkUrl: "https://sistech.org/",
+      linkLabel: "View website",
     },
     {
       id: 4,
-      role: "Volunteer for Tech Events",
+      role: "Volunteer",
       organization: "WELEAD",
       duration: "2/2025 - 9/2025",
       location: "Athens, Greece",
       description:
-        "Supported coordination of tech events, assisting with technical setup, logistics and workshops for 100+ participants.",
+        "WELEAD is an NGO that empowers women in technology. I supported the coordination of tech events, assisted with technical setup, logistics and workshops for 100+ participants.",
+      linkUrl: "https://welead.org/",
+      linkLabel: "View website",
     },
   
   ],
