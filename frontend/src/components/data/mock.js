@@ -3,7 +3,7 @@ export const portfolioData = {
   personal: {
     name: "Eleni Zafeiri",
     tagline:
-      "Computer Science, University of Athens · Founder & Product Manager, TechNotesGR · Open to remote",
+      "Computer Science, University of Athens · Founder & Product Manager, TechNotesGR ",
     bio: "I am a Computer Science student at the National and Kapodistrian University of Athens, with a GPA of 8.2/10, and Founder & Product Manager of TechNotesGR. I build an EdTech platform for Panhellenic Computer Science exam preparation, with quizzes, spaced-repetition flashcards, algorithm and data-structure visualizations, an online GLOSSA interpreter, and progress tracking. Educational content on TikTok and Instagram has passed 100K views, and a partnership with Didactics brought 400 Computer Science videos to students across Greece. I also place in hackathons, mentor new builders, and organize tech events. I am based in Athens and open to remote work.",
     email: "elenzaff@icloud.com",
     phone: "+30 698 342 6662",
