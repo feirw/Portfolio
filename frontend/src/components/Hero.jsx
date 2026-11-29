@@ -9,7 +9,7 @@ const Hero = () => {
   const { personalInfo, loading, error } = usePersonalInfo();
 
   const scrollToNext = () => {
-    document.getElementById('about')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    document.getElementById('experience')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 
   if (loading) {
@@ -44,18 +44,6 @@ const Hero = () => {
         }}
       />
 
-      <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div className="absolute top-24 left-4 sm:left-10 text-zinc-600 font-mono text-xs sm:text-sm opacity-40 motion-reduce:opacity-25 animate-pulse">
-          {`{ "status": "coding" }`}
-        </div>
-        <div className="absolute top-36 right-6 sm:right-16 text-zinc-600 font-mono text-xs sm:text-sm opacity-40 motion-reduce:opacity-25 animate-pulse delay-1000">
-          while (true) learn();
-        </div>
-        <div className="absolute bottom-32 left-8 sm:left-20 text-zinc-600 font-mono text-xs sm:text-sm opacity-40 motion-reduce:opacity-25 animate-pulse delay-2000 max-w-[200px] sm:max-w-none">
-          const future = await build();
-        </div>
-      </div>
-
       <div className="relative z-10 mx-auto w-full max-w-4xl px-5 sm:px-6 text-center">
         <div className="mb-10 sm:mb-12">
           <p className="mb-3 text-xs font-medium uppercase tracking-[0.2em] text-zinc-500">
@@ -70,7 +58,7 @@ const Hero = () => {
           </p>
         </div>
 
-        <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-stretch sm:items-center mb-10 sm:mb-12 max-w-md sm:max-w-none mx-auto">
+        <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3 sm:gap-4 justify-center items-stretch sm:items-center mb-10 sm:mb-12 max-w-md sm:max-w-none mx-auto">
           <Button
             className="bg-white text-black hover:bg-zinc-200 px-8 py-6 sm:py-5 text-base font-semibold shadow-lg shadow-white/5 hover:shadow-white/15 transition-all duration-300 min-h-[48px]"
             onClick={() =>
@@ -82,12 +70,12 @@ const Hero = () => {
 
           <Button
             variant="outline"
+            asChild
             className="border-zinc-600 text-zinc-200 hover:bg-zinc-900/80 hover:text-white hover:border-zinc-500 px-8 py-6 sm:py-5 text-base transition-all duration-300 min-h-[48px]"
-            onClick={() =>
-              document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-            }
           >
-            Get in touch
+            <a href="/ELENI_ZAFEIRI_CV.pdf" target="_blank" rel="noopener noreferrer">
+              View CV
+            </a>
           </Button>
         </div>
 
@@ -125,10 +113,10 @@ const Hero = () => {
           type="button"
           onClick={scrollToNext}
           className="group flex flex-col items-center gap-1 px-4 py-2 text-zinc-500 transition-colors hover:text-zinc-300 focus-visible:text-white min-h-[48px]"
-          aria-label="Scroll to about section"
+          aria-label="Scroll to experience section"
         >
           <span className="text-[10px] uppercase tracking-widest opacity-70 group-hover:opacity-100">
-            About
+            Experience
           </span>
           <ChevronDown className="h-5 w-5 motion-safe:animate-bounce motion-reduce:animate-none" aria-hidden />
         </button>

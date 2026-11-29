@@ -1,7 +1,7 @@
 import React, { useRef, useEffect, useState } from "react";
 import { Card, CardContent, CardHeader, CardTitle } from "./ui/card";
 import { Badge } from "./ui/badge";
-import { MapPin, Users } from "lucide-react";
+import { MapPin, Users, Link as LinkIcon } from "lucide-react";
 import { useVolunteer } from "./hooks/usePortfolioData";
 import LoadingSpinner from "./LoadingSpinner";
 import ErrorMessage from "./ErrorMessage";
@@ -115,16 +115,29 @@ const Volunteer = () => {
                         <Users className="w-4 h-4 mr-2" />
                         <span>{vol.organization}</span>
                       </div>
-                      <div className="flex items-center">
-                        <MapPin className="w-4 h-4 mr-2" />
-                        <span>{vol.location}</span>
-                      </div>
+                      {vol.location && (
+                        <div className="flex items-center">
+                          <MapPin className="w-4 h-4 mr-2" />
+                          <span>{vol.location}</span>
+                        </div>
+                      )}
                     </div>
                   </CardHeader>
                   <CardContent>
-                    <p className="text-gray-300 leading-relaxed mb-4">
+                    <p className="text-gray-300 leading-relaxed">
                       {vol.description}
                     </p>
+                    {vol.linkUrl && (
+                      <a
+                        href={vol.linkUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center mt-4 text-gray-400 hover:text-white transition-colors duration-300"
+                      >
+                        <LinkIcon className="w-4 h-4 mr-2 shrink-0" />
+                        <span>{vol.linkLabel || "View website"}</span>
+                      </a>
+                    )}
                     {vol.achievements?.length > 0 && (
                       <ul className="space-y-2">
                         {vol.achievements.map((ach, idx) => (

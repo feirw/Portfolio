@@ -85,7 +85,7 @@ const Hackathons = () => {
             </span>
           </h2>
           <p className="text-zinc-500 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
-            Intensive builds, bilateral programmes, and innovation challenges — from MVP definition to demo and awards.
+            First-place builds and pitched concepts, from AI video tools to circular-economy products.
           </p>
           <div className="w-20 h-px bg-gradient-to-r from-transparent via-violet-500/60 to-transparent mx-auto mt-6" />
         </div>

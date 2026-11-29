@@ -95,10 +95,18 @@ const Experience = () => {
                     <Building className="w-4 h-4 mr-2" />
                     <span>{education.university}</span>
                   </div>
-                  <div className="flex items-center text-gray-400">
-                    <Calendar className="w-4 h-4 mr-2" />
-                    <span>{education.duration}</span>
-                  </div>
+                  {education.location && (
+                    <div className="flex items-center text-gray-400">
+                      <MapPin className="w-4 h-4 mr-2" />
+                      <span>{education.location}</span>
+                    </div>
+                  )}
+                  {education.duration && (
+                    <div className="flex items-center text-gray-400">
+                      <Calendar className="w-4 h-4 mr-2" />
+                      <span>{education.duration}</span>
+                    </div>
+                  )}
                 </div>
               </CardHeader>
 

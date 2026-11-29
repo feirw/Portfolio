@@ -10,12 +10,10 @@ import { Privacy, Terms, ThankYou, NotFound } from './components/Legal';
 import { Toaster } from './components/ui/toaster';
 import { DEFAULT_DESCRIPTION } from './site';
 
-const About = lazy(() => import('./components/About'));
 const Experience = lazy(() => import('./components/Experience'));
 const Hackathons = lazy(() => import('./components/Hackathons'));
 const Certificates = lazy(() => import('./components/Certificates'));
 const Volunteer = lazy(() => import('./components/Volunteer'));
-const Contact = lazy(() => import('./components/Contact'));
 const Footer = lazy(() => import('./components/Footer'));
 
 const Home = () => {
@@ -31,20 +29,17 @@ const Home = () => {
   return (
     <div className="min-h-screen bg-black">
       <Seo
-        title="Eleni Zafeiri | Informatics student, University of Athens"
+        title="Eleni Zafeiri | Computer Science, University of Athens"
         description={DEFAULT_DESCRIPTION}
         path="/"
         type="profile"
       />
       <JsonLd />
-      <a href="#about" className="skip-to-content">
+      <a href="#experience" className="skip-to-content">
         Skip to main content
       </a>
       <Navbar />
       <Hero />
-      <Suspense fallback={null}>
-        <About />
-      </Suspense>
       <Suspense fallback={null}>
         <Experience />
       </Suspense>
@@ -56,9 +51,6 @@ const Home = () => {
       </Suspense>
       <Suspense fallback={null}>
         <Volunteer />
-      </Suspense>
-      <Suspense fallback={null}>
-        <Contact />
       </Suspense>
       <Suspense fallback={null}>
         <Footer />

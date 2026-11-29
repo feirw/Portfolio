@@ -59,12 +59,10 @@ const Footer = () => {
             <h3 className="text-white font-semibold text-lg">Quick Links</h3>
             <div className="space-y-2">
               {[
-                { name: 'About', href: '#about' },
                 { name: 'Experience', href: '#experience' },
                 { name: 'Hackathons', href: '#hackathons' },
                 { name: 'Certificates', href: '#certificates' },
                 { name: 'Volunteer', href: '#volunteer' },
-                { name: 'Contact', href: '#contact' },
               ].map((link) => (
                 <button
                   key={link.name}

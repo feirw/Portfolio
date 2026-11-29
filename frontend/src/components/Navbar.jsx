@@ -3,7 +3,7 @@ import { useLocation, useNavigate } from 'react-router-dom';
 import { Menu, X, Github } from 'lucide-react';
 import { usePersonalInfo } from './hooks/usePortfolioData';
 
-const SECTION_IDS = ['about', 'experience', 'hackathons', 'certificates', 'volunteer', 'contact'];
+const SECTION_IDS = ['experience', 'hackathons', 'certificates', 'volunteer'];
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -13,12 +13,10 @@ const Navbar = () => {
   const { pathname } = useLocation();
 
   const navItems = [
-    { name: 'About', href: '#about' },
     { name: 'Experience', href: '#experience' },
     { name: 'Hackathons', href: '#hackathons' },
     { name: 'Certificates', href: '#certificates' },
     { name: 'Volunteer', href: '#volunteer' },
-    { name: 'Contact', href: '#contact' },
   ];
 
   useEffect(() => {

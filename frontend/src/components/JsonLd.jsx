@@ -22,11 +22,11 @@ const JsonLd = () => {
           name: personal.name,
           givenName: 'Eleni',
           familyName: 'Zafeiri',
-          jobTitle: 'Informatics student and founder of TechnotesGR',
+          jobTitle: 'Founder and Product Manager at TechNotesGR',
           description: personal.bio,
           url: `${SITE_URL}/`,
-          image: `${SITE_URL}/photos/123.jpg`,
           email: personal.email,
+          telephone: personal.phone,
           nationality: 'GR',
           address: {
             '@type': 'PostalAddress',
