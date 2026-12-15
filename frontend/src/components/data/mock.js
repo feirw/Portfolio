@@ -3,11 +3,11 @@ export const portfolioData = {
   personal: {
     name: "Eleni Zafeiri",
     tagline:
-      "Computer Science, University of Athens · Founder & Product Manager, TechNotesGR ",
-    bio: "I am a Computer Science student at the National and Kapodistrian University of Athens, with a GPA of 8.2/10, and Founder & Product Manager of TechNotesGR. I build an EdTech platform for Panhellenic Computer Science exam preparation, with quizzes, spaced-repetition flashcards, algorithm and data-structure visualizations, an online GLOSSA interpreter, and progress tracking. Educational content on TikTok and Instagram has passed 100K views, and a partnership with Didactics brought 400 Computer Science videos to students across Greece. I also place in hackathons, mentor new builders, and organize tech events. I am based in Athens and open to remote work.",
+      "Computer Science, University of Athens · Founder & Product Manager, TechNotesGR · Open to remote",
+    bio: "I am a Computer Science student at the National and Kapodistrian University of Athens, with a GPA of 8.2/10. I am Founder & Product Manager of TechNotesGR, an EdTech platform for Panhellenic Computer Science exam preparation, and I was Product Owner of Honglong, an online tutoring platform for Asian languages. Educational content on TikTok and Instagram has passed 500K views. I am based in Athens and open to remote work.",
     email: "elenzaff@icloud.com",
     phone: "+30 698 342 6662",
-    location: "Athens, Greece · ",
+    location: "Athens, Greece · Open to remote",
     languages: [
       { name: "English", level: "C2 – ECPE, LRN" },
       { name: "French", level: "B2 – DELF" },
@@ -23,7 +23,7 @@ export const portfolioData = {
   skills: [
     {
       title: "Languages",
-      items: ["JavaScript", "Java", "C", "C++", "SQL", "Python"],
+      items: ["JavaScript", "TypeScript", "Python", "Java", "C", "C++", "Swift", "SQL", "HTML/CSS"],
     },
     {
       title: "Frontend",
@@ -35,7 +35,7 @@ export const portfolioData = {
     },
     {
       title: "AI tools",
-      items: ["Claude Code", "Prompt Engineering", "AI-Assisted Development", "LLM-Based Workflows"],
+      items: ["Claude Code", "Lovable", "OpenAI API", "Prompt Engineering", "AI-Assisted Development", "LLM-Based Workflows"],
     },
     {
       title: "Collaboration",
@@ -61,16 +61,30 @@ export const portfolioData = {
       id: 1,
       company: "TechNotesGR",
       position: "Founder & Product Manager",
-      duration: "June 2025 – Present",
+      duration: "Jul 2024 – Present",
       location: "Remote",
       description:
         "EdTech platform that helps students prepare for the Panhellenic Computer Science exam.",
       achievements: [
         "Built and launched interactive quizzes, spaced-repetition flashcards, algorithm visualizations, an online GLOSSA interpreter, data structure visualizations, and curriculum progress tracking.",
-        "Partnered with Didactics to produce and sell 400 educational Computer Science videos, reaching hundreds of students preparing for the Panhellenic exams.",
-        "Generated 100K+ views across TikTok and Instagram through educational content, helping students throughout Greece access free Computer Science learning resources.",
+        "Generated 500K+ views across TikTok and Instagram through educational content, helping students throughout Greece access free Computer Science learning resources.",
+        "Traveled to San Francisco and Silicon Valley for professional development, visiting the headquarters of Google, Apple, and GitHub and discussing EdTech with industry experts.",
       ],
       website_url: "https://www.technotes.gr/",
+    },
+    {
+      id: 2,
+      company: "Honglong",
+      position: "Product Owner",
+      duration: "Sep 2025 – Jun 2026",
+      location: "Remote",
+      description:
+        "Online tutoring platform for learning Asian languages.",
+      achievements: [
+        "Defined the product vision and roadmap and prioritized the backlog based on student and instructor needs.",
+        "Translated learner feedback and business goals into user stories and acceptance criteria, coordinating developers, designers, and language instructors through sprint planning and reviews.",
+        "Collaborated with instructors to align course content and platform features with students’ learning goals, improving the online learning experience.",
+      ],
     },
   ],
 
@@ -109,15 +123,6 @@ export const portfolioData = {
       certificatePdf: "/certificates/prompt.pdf",
     },
     {
-      id: 3,
-      title: "Digital Literacy",
-      issuer: "Cisco Networking Academy",
-      date: "8/2025",
-      description: "Foundational digital literacy and safe technology use.",
-      link: "https://www.netacad.com/",
-      certificatePdf: "/certificates/dig.pdf",
-    },
-    {
       id: 2,
       title: "Data Storytelling",
       issuer: "Deloitte",
@@ -135,7 +140,8 @@ export const portfolioData = {
       organizer: "OpenAI",
       period: "July 2026",
       description:
-        "Built Reelio, an AI-powered video editor that transforms raw footage into ready-to-publish social media content in minutes.",
+        "Built Reelio, an AI video editor that turns raw footage into ready-to-publish social content in minutes.",
+      skills: ["Python", "FFmpeg", "OpenAI API"],
       highlight: "1st place",
     },
     {
@@ -145,19 +151,9 @@ export const portfolioData = {
       period: "May 2026",
       description:
         "Built Epirus Shield, a real-time scam call detection system for the Bank of Epirus.",
+      skills: ["TypeScript", "Swift", "JavaScript"],
       highlight: "1st place",
       linkUrl: "https://github.com/artemisln/epirus-shield",
-      linkLabel: "View repository",
-    },
-    {
-      id: 3,
-      title: "2nd Blue & Circular Economy Hackathon",
-      organizer: "Odyssea",
-      period: "December 2024",
-      description:
-        "Built Hook & Grab, a marketplace enabling amateur fishers to buy and sell second-hand fishing equipment.",
-      highlight: "1st place",
-      linkUrl: "https://github.com/feirw/hook-and-grab",
       linkLabel: "View repository",
     },
     {
@@ -169,17 +165,30 @@ export const portfolioData = {
         "Developed and pitched a tourism-focused business concept, presenting market analysis and a go-to-market strategy to a panel of judges.",
       highlight: "3rd place",
     },
+    {
+      id: 3,
+      title: "2nd Blue & Circular Economy Hackathon",
+      organizer: "Odyssea",
+      period: "December 2024",
+      description:
+        "Built Hook & Grab, a marketplace enabling amateur fishers to buy and sell second-hand fishing equipment.",
+      skills: ["JavaScript", "HTML", "CSS"],
+      highlight: "1st place",
+      linkUrl: "https://github.com/feirw/hook-and-grab",
+      linkLabel: "View repository",
+    },
   ],
 
   volunteer: [
     {
-      id: 5,
-      role: "Technology Mentor",
-      organization: "OpenConf",
-      duration: "Oct 2026 – Nov 2026",
+      id: 0,
+      role: "Athens Ambassador",
+      organization: "Hackathon Hub EU",
+      duration: "Sep 2026 – Present",
+      location: "Athens, Greece",
       description:
-        "Mentored 20+ children in developing their own games using Lovable, introducing them to AI-assisted software development at the Open4Kids Hackathon.",
-      linkUrl: "https://open-conf.gr/",
+        "Represent Athens in Hackathon Hub EU’s network of 110+ city ambassadors, connecting local builders, organizers, and communities with international hackathon opportunities.",
+      linkUrl: "https://hackathonhub.eu/",
       linkLabel: "View website",
     },
     {
@@ -194,14 +203,13 @@ export const portfolioData = {
       linkLabel: "View website",
     },
     {
-      id: 0,
-      role: "Athens Ambassador",
-      organization: "Hackathon Hub EU",
-      duration: "Sep 2026 – Present",
-      location: "Athens, Greece",
+      id: 5,
+      role: "Technology Mentor",
+      organization: "OpenConf",
+      duration: "Oct 2026 – Nov 2026",
       description:
-        "Represent Athens in Hackathon Hub EU’s network of 110+ city ambassadors, connecting local builders, organizers, and communities with international hackathon opportunities.",
-      linkUrl: "https://hackathonhub.eu/",
+        "Mentored 20+ children in developing their own games using Lovable, introducing them to AI-assisted software development at the Open4Kids Hackathon.",
+      linkUrl: "https://open-conf.gr/",
       linkLabel: "View website",
     },
     {
