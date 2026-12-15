@@ -15,8 +15,8 @@ const Seo = ({
   description = DEFAULT_DESCRIPTION,
   path = '/',
   type = 'website',
-  image = `${SITE_URL}/photos/123.jpg`,
-  imageAlt = `Portrait and work of ${SITE_NAME}`,
+  image = `${SITE_URL}/og.jpg`,
+  imageAlt = SITE_NAME,
   noIndex = false,
 }) => {
   const canonical = `${SITE_URL}${path === '/' ? '/' : path}`;
@@ -34,13 +34,22 @@ const Seo = ({
     upsertMeta('meta[property="og:description"]', { property: 'og:description', content: description });
     upsertMeta('meta[property="og:url"]', { property: 'og:url', content: canonical });
     upsertMeta('meta[property="og:type"]', { property: 'og:type', content: type });
-    upsertMeta('meta[property="og:image"]', { property: 'og:image', content: image });
-    upsertMeta('meta[property="og:image:alt"]', { property: 'og:image:alt', content: imageAlt });
     upsertMeta('meta[property="og:site_name"]', { property: 'og:site_name', content: SITE_NAME });
-    upsertMeta('meta[name="twitter:card"]', { name: 'twitter:card', content: 'summary_large_image' });
+    upsertMeta('meta[name="twitter:card"]', { name: 'twitter:card', content: image ? 'summary_large_image' : 'summary' });
     upsertMeta('meta[name="twitter:title"]', { name: 'twitter:title', content: fullTitle });
     upsertMeta('meta[name="twitter:description"]', { name: 'twitter:description', content: description });
-    upsertMeta('meta[name="twitter:image"]', { name: 'twitter:image', content: image });
+
+    if (image) {
+      upsertMeta('meta[property="og:image"]', { property: 'og:image', content: image });
+      upsertMeta('meta[name="twitter:image"]', { name: 'twitter:image', content: image });
+      if (imageAlt) {
+        upsertMeta('meta[property="og:image:alt"]', { property: 'og:image:alt', content: imageAlt });
+      }
+    } else {
+      document.head.querySelector('meta[property="og:image"]')?.remove();
+      document.head.querySelector('meta[property="og:image:alt"]')?.remove();
+      document.head.querySelector('meta[name="twitter:image"]')?.remove();
+    }
 
     let link = document.head.querySelector('link[rel="canonical"]');
     if (!link) {
