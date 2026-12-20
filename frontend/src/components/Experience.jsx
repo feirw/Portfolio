@@ -111,6 +111,15 @@ const Experience = () => {
               </CardHeader>
 
               <CardContent>
+                {Array.isArray(education.highlights) && education.highlights.length > 0 && (
+                  <ul className="mb-6 space-y-2">
+                    {education.highlights.map((item) => (
+                      <li key={item} className="text-gray-300 text-sm leading-relaxed">
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 <div>
                   <h4 className="text-white font-semibold mb-4">Relevant coursework</h4>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">

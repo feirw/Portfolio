@@ -4,7 +4,7 @@ export const portfolioData = {
     name: "Eleni Zafeiri",
     tagline:
       "Computer Science, University of Athens · Founder & Product Manager, TechNotesGR · Open to remote",
-    bio: "I am a Computer Science student at the National and Kapodistrian University of Athens, with a GPA of 8.2/10. I am Founder & Product Manager of TechNotesGR, an EdTech platform for Panhellenic Computer Science exam preparation, and I was Product Owner of Honglong, an online tutoring platform for Asian languages. Educational content on TikTok and Instagram has passed 500K views. I am based in Athens and open to remote work.",
+    bio: "I am a Computer Science student at the National and Kapodistrian University of Athens, with a GPA of 8.2/10. I am Founder & Product Manager of TechNotesGR, an EdTech platform for Panhellenic Computer Science exam preparation, and I was Product Owner of Honglong, an online Chinese-learning platform. Educational content on TikTok and Instagram has passed 500K views. I am based in Athens and open to remote work.",
     email: "elenzaff@icloud.com",
     phone: "+30 698 342 6662",
     location: "Athens, Greece · Open to remote",
@@ -22,24 +22,20 @@ export const portfolioData = {
 
   skills: [
     {
+      title: "Product",
+      items: ["Roadmapping", "Backlog Prioritization", "Requirements Gathering", "User Stories", "Sprint Planning", "Agile/Scrum"],
+    },
+    {
       title: "Languages",
-      items: ["JavaScript", "TypeScript", "Python", "Java", "C", "C++", "Swift", "SQL", "HTML/CSS"],
+      items: ["JavaScript", "TypeScript", "Python", "Java", "C", "C++", "SQL"],
     },
     {
-      title: "Frontend",
-      items: ["React.js", "Tailwind CSS", "Responsive Design", "Component-Based Architecture"],
+      title: "Frontend & Tools",
+      items: ["React.js", "Tailwind CSS", "Responsive Design", "Git", "GitHub", "VS Code", "Jira", "CI/CD Workflows"],
     },
     {
-      title: "Development tools",
-      items: ["Git", "GitHub", "VS Code", "Jira", "Agile/Scrum", "CI/CD Workflows"],
-    },
-    {
-      title: "AI tools",
-      items: ["Claude Code", "Lovable", "OpenAI API", "Prompt Engineering", "AI-Assisted Development", "LLM-Based Workflows"],
-    },
-    {
-      title: "Collaboration",
-      items: ["Async Remote Work", "Written Communication", "Cross-Functional Teamwork", "Ownership"],
+      title: "AI Tools",
+      items: ["Claude Code", "Prompt Engineering", "AI-Assisted Development", "LLM-Based Workflows"],
     },
   ],
 
@@ -64,11 +60,11 @@ export const portfolioData = {
       duration: "Jul 2024 – Present",
       location: "Remote",
       description:
-        "EdTech platform that helps students prepare for the Panhellenic Computer Science exam.",
+        "EdTech platform for Panhellenic Computer Science exam preparation.",
       achievements: [
-        "Built and launched interactive quizzes, spaced-repetition flashcards, algorithm visualizations, an online GLOSSA interpreter, data structure visualizations, and curriculum progress tracking.",
-        "Generated 500K+ views across TikTok and Instagram through educational content, helping students throughout Greece access free Computer Science learning resources.",
-        "Traveled to San Francisco and Silicon Valley for professional development, visiting the headquarters of Google, Apple, and GitHub and discussing EdTech with industry experts.",
+        "Built and launched an EdTech platform for Panhellenic Computer Science exam preparation, featuring interactive quizzes, spaced-repetition flashcards, algorithm and data-structure visualizations, and curriculum progress tracking.",
+        "Owned the product end to end: defined the roadmap, prioritized features around student needs, and shipped releases.",
+        "Generated 500K+ views on TikTok and Instagram and 10,000 annual visits through educational content, giving students across Greece free access to Computer Science learning resources.",
       ],
       website_url: "https://www.technotes.gr/",
     },
@@ -79,11 +75,25 @@ export const portfolioData = {
       duration: "Sep 2025 – Jun 2026",
       location: "Remote",
       description:
-        "Online tutoring platform for learning Asian languages.",
+        "Online Chinese-learning platform.",
       achievements: [
-        "Defined the product vision and roadmap and prioritized the backlog based on student and instructor needs.",
-        "Translated learner feedback and business goals into user stories and acceptance criteria, coordinating developers, designers, and language instructors through sprint planning and reviews.",
-        "Collaborated with instructors to align course content and platform features with students’ learning goals, improving the online learning experience.",
+        "Owned vision, roadmap, and backlog of an online Chinese-learning platform, prioritizing student and instructor needs.",
+        "Turned learner feedback into user stories and acceptance criteria, coordinating developers and designers through sprints.",
+        "Partnered with 3 instructors to align course content and platform features with students’ learning goals.",
+      ],
+    },
+    {
+      id: 3,
+      company: "Threenitas",
+      position: "Business Analyst Intern",
+      duration: "Sep 2025 – Oct 2025",
+      location: "Hybrid",
+      description:
+        "Business analysis internship.",
+      achievements: [
+        "Gathered business requirements from stakeholders and translated them into functional specifications and user stories.",
+        "Analyzed workflows and data to identify process improvements, presenting recommendations to the team.",
+        "Collaborated with developers and stakeholders to refine the backlog and keep requirements aligned with business goals.",
       ],
     },
   ],
@@ -93,6 +103,9 @@ export const portfolioData = {
     university: "National and Kapodistrian University of Athens",
     location: "Athens, Greece",
     gpa: "8.2/10",
+    highlights: [
+      "Admitted with 19,000/20,000 Panhellenic points; scholarships and Eurobank academic excellence award.",
+    ],
     relevant_courses1: [
       "Data Structures & Algorithms",
       "Object-Oriented Programming",
@@ -102,7 +115,6 @@ export const portfolioData = {
     ],
   },
 
-  /* Certificates: reverse chronological (newest first) by issue month/year */
   certificates: [
     {
       id: 4,
@@ -121,15 +133,6 @@ export const portfolioData = {
       description: "Effective prompting for generative AI workflows.",
       link: "https://www.aws.training/",
       certificatePdf: "/certificates/prompt.pdf",
-    },
-    {
-      id: 2,
-      title: "Data Storytelling",
-      issuer: "Deloitte",
-      date: "1/2025",
-      description: "Data storytelling and communicating technical findings with clarity.",
-      link: "https://www2.deloitte.com/",
-      certificatePdf: "/certificates/deloite.pdf",
     },
   ],
 
@@ -162,7 +165,7 @@ export const portfolioData = {
       organizer: "IST College",
       period: "March 2026",
       description:
-        "Developed and pitched a tourism-focused business concept, presenting market analysis and a go-to-market strategy to a panel of judges.",
+        "Developed and pitched a tourism-focused business concept, presenting market analysis and a go-to-market strategy to a panel of judges. Prize: full scholarship for a master’s degree at the University of Southampton.",
       highlight: "3rd place",
     },
     {
@@ -187,19 +190,8 @@ export const portfolioData = {
       duration: "Sep 2026 – Present",
       location: "Athens, Greece",
       description:
-        "Represent Athens in Hackathon Hub EU’s network of 110+ city ambassadors, connecting local builders, organizers, and communities with international hackathon opportunities.",
+        "Represent Athens in Hackathon Hub EU’s network of 110+ city ambassadors, connecting builders with global events.",
       linkUrl: "https://hackathonhub.eu/",
-      linkLabel: "View website",
-    },
-    {
-      id: 6,
-      role: "Hackathon & Event Planner",
-      organization: "Vibe and Build",
-      duration: "Jul 2026 – Present",
-      location: "Greece",
-      description:
-        "Organize events and hackathons for the Lovable community in Greece.",
-      linkUrl: "https://vibeandbuild.gr/",
       linkLabel: "View website",
     },
     {
@@ -208,28 +200,28 @@ export const portfolioData = {
       organization: "OpenConf",
       duration: "Oct 2026 – Nov 2026",
       description:
-        "Mentored 20+ children in developing their own games using Lovable, introducing them to AI-assisted software development at the Open4Kids Hackathon.",
+        "Mentored 20+ children building games with Lovable at the Open4Kids Hackathon, introducing AI-assisted development.",
       linkUrl: "https://open-conf.gr/",
       linkLabel: "View website",
     },
     {
       id: 1,
-      role: "Technical Project Manager",
+      role: "Hackathon Coordinator",
       organization: "DiT Coding Club",
       duration: "Dec 2024 – Mar 2026",
       location: "Athens, Greece",
       description:
-        "Organized hackathons, including Texas A&M University, EKPATHON, and Open Innovation events, coordinating logistics, mentors, and judging panels.",
+        "Organized hackathons (Texas A&M University, EKPATHON, Open Innovation), coordinating logistics and judges.",
       linkUrl: "https://codingclub.di.uoa.gr/",
       linkLabel: "View website",
     },
     {
       id: 3,
-      role: "Tech Mentor",
+      role: "Technology Mentor",
       organization: "Sistech Global",
       duration: "Sep 2025 – Dec 2025",
       description:
-        "Mentored refugee women transitioning into tech careers, teaching foundational programming concepts and providing guidance on job-readiness skills.",
+        "Mentored refugee women transitioning into tech, teaching foundational programming and job-readiness skills.",
       linkUrl: "https://sis.tech/greece/",
       linkLabel: "View website",
     },

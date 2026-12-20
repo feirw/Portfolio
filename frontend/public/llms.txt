@@ -1,6 +1,6 @@
 # Eleni Zafeiri
 
-> Informatics and Telecommunications student at the National and Kapodistrian University of Athens. Founder of TechnotesGR, hackathon participant.
+> Computer Science student at the National and Kapodistrian University of Athens. Founder & Product Manager of TechNotesGR, Product Owner, and hackathon participant.
 
 - Site: https://elenizafeiri.com/
 - Email: elenzaff@icloud.com
@@ -10,7 +10,7 @@
 
 ## Pages
 
-- [Home](https://elenizafeiri.com/): About, experience, hackathons, certificates, volunteer work, and contact.
+- [Home](https://elenizafeiri.com/): Experience, hackathons, certificates, and volunteer work.
 - [Privacy policy](https://elenizafeiri.com/privacy)
 - [Terms of use](https://elenizafeiri.com/terms)
 
